@@ -160,34 +160,6 @@ speech-to-text-app/
    - Run `npm install` in frontend directory
    - Check if port 3000 is available
 
-## 📈 Performance Tips
-
-- Use Chrome for best speech recognition accuracy
-- Speak clearly with minimal background noise
-- Keep sentences moderate length for better recognition
-- Use good quality microphone for better results
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- Web Speech API for browser-based speech recognition
-- Spring Boot for the robust backend framework
-- React for the modern frontend framework
-- H2 Database for easy development setup
-
----
-
 **Enjoy building with speech! 🎤✨**
 
 
