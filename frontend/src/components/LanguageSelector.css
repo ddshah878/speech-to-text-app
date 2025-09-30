@@ -1,0 +1,56 @@
+.language-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.language-selector label {
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+}
+
+.language-dropdown {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  color: white;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.language-dropdown:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.language-dropdown:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.language-dropdown option {
+  background: #2c3e50;
+  color: white;
+  padding: 8px;
+}
+
+@media (max-width: 768px) {
+  .language-selector {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+  .language-dropdown {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+
+

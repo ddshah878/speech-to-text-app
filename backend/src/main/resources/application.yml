@@ -1,0 +1,64 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: speech-to-text-backend
+  
+  # H2 Database Configuration
+  datasource:
+    url: jdbc:h2:mem:speechnotes
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  
+  # JPA Configuration
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  
+  # H2 Console (for debugging)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true
+
+# Logging Configuration
+logging:
+  level:
+    com.speechnotes: INFO
+    org.springframework.web.socket: INFO
+    org.hibernate.SQL: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
+# Custom Application Properties
+app:
+  websocket:
+    allowed-origins: "*"
+  cors:
+    allowed-origins: "http://localhost:3000,http://127.0.0.1:3000"
+  speech:
+    supported-languages:
+      - "en-US"
+      - "es-ES" 
+      - "fr-FR"
+      - "de-DE"
+      - "it-IT"
+      - "pt-BR"
+      - "ru-RU"
+      - "ja-JP"
+      - "ko-KR"
+      - "zh-CN"
+      - "hi-IN"
+      - "ar-SA"
+
